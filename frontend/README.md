@@ -22,4 +22,4 @@ npm run dev
 
 ## UI design references
 
-Figma design screenshots are located in `docs/ui-design/`.
+Framer design screenshots are located in `docs/ui-design/`.
